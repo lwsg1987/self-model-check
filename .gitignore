@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+*.log
+session.json
+summary.json
+answers.json
+reply_*.txt

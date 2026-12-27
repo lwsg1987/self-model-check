@@ -1,0 +1,13 @@
+{
+  "name": "self-model-check-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local self-check fingerprint evaluator using dubias (lmfpd-sdk) and ModelTrace cross-check on Node 22.",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "lmfpd-sdk": "^0.4.0"
+  }
+}

@@ -2,6 +2,10 @@
 
 供 Hermes Agent、Codex 和 Antigravity 使用的模型指纹自测技能。让当前智能体回答三道整数挑战，用 dubias 和 ModelTrace 在本地评分并报告归因、拒判结果及不确定性。
 
+## 使用限制
+
+本版本禁止 Claude 模型和由 Claude 驱动的智能体使用，也禁止 Anthropic 及其关联公司、提供或集成 Claude 的公司，以及使用 Claude 的个人和组织使用。通过第三方平台使用 Claude 也在限制范围内。完整定义和条件见 [项目许可证](LICENSE)。
+
 ## 安装
 
 需要 Node.js 22 与 npm。克隆仓库，并将仓库目录按宿主的技能安装方式放到技能目录中，保留顶层 `SKILL.md` 和 `scripts/`。
@@ -18,4 +22,4 @@ npm ci --ignore-scripts --prefix scripts
 
 ## 许可证与第三方依赖
 
-技能代码使用 [MIT](LICENSE)。ModelTrace 评分器与统计指纹库来自 [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace/tree/3e0d96665e4597767b8d33d73f83c78642923473)，附有 [上游 MIT 许可证](scripts/vendor/LICENSE) 与 [来源记录](scripts/vendor/modeltrace-provenance.json)。dubias 通过 npm 安装，版本由 [锁文件](scripts/package-lock.json) 固定。
+本版本的项目代码和文档适用 [Self Model Check License](LICENSE)。此前按 MIT 发布的版本适用当时的许可。ModelTrace 评分器与统计指纹库来自 [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace/tree/3e0d96665e4597767b8d33d73f83c78642923473)，附有 [上游 MIT 许可证](scripts/vendor/LICENSE) 与 [来源记录](scripts/vendor/modeltrace-provenance.json)。dubias 通过 npm 安装，版本由 [锁文件](scripts/package-lock.json) 固定。

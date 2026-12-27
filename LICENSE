@@ -1,21 +1,50 @@
-MIT License
+Self Model Check License, version 1.0
 
-Copyright (c) 2026 Self Model Check contributors
+Copyright (c) 2026 Self Model Check contributors.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This license applies to the project's own code and documentation distributed
+with this file. Third-party components are governed by their own licenses.
+Permissions granted for earlier releases continue under their original terms.
+Rights arising independently under applicable law or platform terms are
+outside the scope of this license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Definitions
+
+"Claude" means Anthropic's Claude models and products or services that give
+access to those models, including Claude Code and access through third-party
+providers.
+
+"Restricted party" means any of the following.
+
+- Anthropic and any entity that directly or indirectly controls Anthropic, is
+  controlled by Anthropic, or is under common control with Anthropic.
+- Any entity that provides, resells, integrates, or operates a Claude product or
+  service.
+- Any person or organization that uses Claude, directly or through a third
+  party, for personal or organizational purposes. Use on an organization's
+  behalf counts as use by that organization.
+
+3. Permission and conditions
+
+Subject to this license, the copyright holders grant recipients who are
+eligible under Section 2 a nonexclusive, worldwide, royalty-free permission
+to use, copy, modify, and redistribute the covered material and modifications.
+Keep this license and the applicable copyright notices with any copy or
+modified version you distribute.
+
+This license grants no permission to a restricted party. Use of the covered
+material by, through, or on behalf of a Claude model or a Claude-powered
+agent is prohibited. You may not use it for a restricted party, knowingly
+provide it to a restricted party, or enable a restricted party to use it
+through an intermediary or hosted service.
+
+4. Termination and warranty
+
+Permission under this license ends automatically if you breach its conditions
+or become a restricted party. All rights not expressly granted are reserved.
+
+To the extent permitted by law, the covered material is provided as is,
+without warranties of any kind. The copyright holders are not liable for
+claims or damages arising from its use.
